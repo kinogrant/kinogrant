@@ -4,6 +4,8 @@
 
 WordPress / WooCommerce developer and SEO specialist. Working with websites and SEO since 2009: from freelancing on SEO forums to my own agencies (teams of up to 20, 3,000+ projects). Now I run my own network of sites and client sites, write my own WordPress plugins, and work on SEO and visibility in AI answers (GEO).
 
+**Website:** [sudorgin.net](https://sudorgin.net/) (services, plugin catalog, cases and blog)
+
 ## Scale
 - Own network of sites (game portals, a movie and series release-date site, a Minecraft portal with automatic mod publishing): **600,000+ visitors per month from all sources**, including **380,000+ Google clicks per 28 days** (Search Console, Dec 2026). The main site grew almost 4x in 16 months.
 - Client sites: about 300-390K visitors per month (Yandex Metrica): education project, online stores, service sites.
@@ -27,11 +29,12 @@ WordPress · WooCommerce · PHP · WPML · Cloudflare · Google Search Console /
 - 2,336 posts translated into 4 languages for about $11 with a custom WPML module
 
 ## Projects
+- [FreeDrop](https://github.com/kinogrant/FreeDrop) — free open-source Windows tray app that claims free Epic Games Store giveaways
 - [TempCleaner](https://github.com/kinogrant/TempCleaner) — free open-source temp file cleaner for Windows
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/valerii-sudorgin) · [Freelancehunt](https://freelancehunt.com/freelancer/kinogrant.html) · [Telegram @kinogrant](https://t.me/kinogrant)
+[Website](https://sudorgin.net/) · [LinkedIn](https://www.linkedin.com/in/valerii-sudorgin) · [Freelancehunt](https://freelancehunt.com/freelancer/kinogrant.html) · [Telegram @kinogrant](https://t.me/kinogrant) · [YouTube](https://www.youtube.com/@valerii-sudorgin) · [WordPress.org](https://profiles.wordpress.org/sudorgin/)
 Open to freelance projects and long-term support. Send me your site URL, I will name the top 3 issues I see.
 
 ---
-**RU/UK.** Працюю з сайтами та SEO з 2009 року. Власна мережа сайтів (600 тис.+ відвідувачів на місяць), власні плагіни WordPress, SEO та GEO. Пишіть у Telegram.
+**RU/UK.** Працюю з сайтами та SEO з 2009 року. Власна мережа сайтів (600 тис.+ відвідувачів на місяць), власні плагіни WordPress, SEO та GEO. Сайт: [sudorgin.net/uk](https://sudorgin.net/uk/). Пишіть у Telegram.
